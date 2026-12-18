@@ -1,0 +1,15 @@
+{
+  "name": "app-nodejs-facturacion",
+  "version": "1.0.0",
+  "description": "Frontend Facturacion ARCA - Programacion 3 UTN",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
